@@ -1,0 +1,2 @@
+# Virtual-Customer---AI-based-Beta-Testing-System-for-product-pre-launch
+ iPersona is a valuable tool that helps Apple better understand how different customer groups might respond to a new iPhone. By using clustering techniques to group customers into distinct personas, the system identifies which segments are more likely to embrace the new product &amp; highlights potential areas for improvement before the official launch
